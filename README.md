@@ -6,7 +6,11 @@ Solutions and recorded runs for three parallel computing lab assignments. The qu
 | --- | --- |
 | [MPI and sockets](01-mpi/README.md) | 10 programs tested locally. Physical multi-node measurements are pending. |
 | [Pthreads and OpenMP](02-pthreads-openmp/README.md) | All 10 programs tested locally. |
-| [CUDA](03-cuda/README.md) | 4 questions pending. |
+| [CUDA](03-cuda/README.md) | All 4 programs tested on a Colab Tesla T4. |
+
+## Run evidence
+
+[All 24 questions and their run records](RUNS.md) · [CUDA runtime record](03-cuda/runtime.txt)
 
 ## Find a question
 
@@ -80,4 +84,4 @@ gcc -std=c11 -O3 -Wall -Wextra -D_POSIX_C_SOURCE=200809L -pthread solution.c -o 
 
 ## Setup and measurement notes
 
-The Windows compiler on the test PC was missing the Pthreads development library, so the programs were built and run in Ubuntu under WSL. The PC has a Core i3-1005G1 with two physical cores and four logical threads. The MPI figures measure 1, 2, and 4 ranks on that one machine. The CUDA questions still need implementation and a GPU environment for testing and timing.
+The Windows compiler on the test PC was missing the Pthreads development library, so the programs were built and run in Ubuntu under WSL. The PC has a Core i3-1005G1 with two physical cores and four logical threads. The MPI figures measure 1, 2, and 4 ranks on that one machine. CUDA ran separately on a Colab Tesla T4. All 84 launch configurations passed CPU-reference checks.

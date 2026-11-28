@@ -1,0 +1,16 @@
+Runtime recorded at 2026-11-28T06:29:36.773902+00:00
+name, memory.total [MiB], driver_version
+Tesla T4, 15360 MiB, 580.82.07
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+All 84 launch configurations completed and passed CPU-reference checks.
+vector-matrix: 18 configurations, 18 verified
+matrix-matrix: 24 configurations, 24 verified
+floyd-warshall: 24 configurations, 24 verified
+mandelbrot: 18 configurations, 18 verified
+SHA-256 cuda_lab.cu: 74cbd88a68ad24f060771b0e6221865efdd5803286913428ad5f894e473b25ef
+SHA-256 timings.csv: 95ac1b300edd581acc8cbc5f01613897c5e953932f2052ee359fe0a368ad9bee
+SHA-256 mandelbrot.pgm: da0fe6819bc36571389a1310d54b79b8e6e27d448bf96b83cd5d82e570a28da2

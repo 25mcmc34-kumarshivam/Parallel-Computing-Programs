@@ -2,3 +2,4 @@ solution
 solution.exe
 __pycache__/
 *.o
+/03-cuda/cuda_lab
