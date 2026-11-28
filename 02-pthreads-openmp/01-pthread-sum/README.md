@@ -1,4 +1,8 @@
-# Shared sum with Pthreads
+# Question 1 · Shared sum with Pthreads
+
+**Assignment** · Pthreads and OpenMP, `pc-questions-2.pdf`, question 1
+
+[Repository home](../../README.md) · [Assignment index](../README.md)
 
 ## Question
 
@@ -6,11 +10,13 @@ Create N threads that take numbers from a list using a shared index, compute par
 
 ## Solution
 
-A mutex protects the next index and each thread's final addition. Each thread accumulates its own partial sum before updating the shared total.
+A shared index identifies the next list element. Each worker locks the index to claim an element, adds the value to its own partial sum, then locks once more to add its total to the shared result. The program checks the result against a sequential sum.
+
+Source code · [solution.c](solution.c)
 
 ## Build and run
 
-Run from this question's directory in Ubuntu or WSL.
+Run these commands from this question's directory in Ubuntu or WSL.
 
 ```bash
 gcc -std=c11 -O3 -Wall -Wextra -D_POSIX_C_SOURCE=200809L -pthread solution.c -o solution
@@ -19,8 +25,20 @@ gcc -std=c11 -O3 -Wall -Wextra -D_POSIX_C_SOURCE=200809L -pthread solution.c -o 
 
 ## Recorded output
 
-The final field is the total of the generated input list.
+The input of 100000 values sums to 499996.
 
-[Terminal output](output.txt) · [Timing and speedup data](timings.csv) · [Runtime graphs](timings.html) (open locally in a browser)
+```text
+pthread-sum,100000,4,0.005035470,499996
+```
 
-Timings are the median of three runs for each tested input and worker count. CPU workers are threads.
+The full terminal record, including the commands, is in [output.txt](output.txt).
+
+## Performance results
+
+[Timing and speedup data](timings.csv) · [Runtime graphs](timings.html)
+
+Open the HTML file in a browser after cloning or downloading the repository. The CSV reports the median of three runs for each size and worker count, with speedup relative to one worker.
+
+## What makes this difficult
+
+A lock is needed to stop threads from claiming the same element. Locking once per element makes contention visible as the thread count increases.

@@ -1,10 +1,14 @@
-# PDF 3 · CUDA
+# CUDA
 
-Source assignment: pc-questions-3.pdf.
+Source assignment · `pc-questions-3.pdf`
 
-These four questions are listed for tracking. They are pending and have no run commands or recorded GPU outputs yet.
+[Repository home](../README.md)
 
-1. [Vector–matrix multiplication](01-vector-matrix/README.md)
-2. [Matrix multiplication](02-matrix-matrix/README.md)
-3. [Shortest paths](03-shortest-path/README.md)
-4. [Mandelbrot set](04-mandelbrot/README.md)
+The four CUDA questions are pending. Each page describes the question and what is needed for a real GPU run.
+
+| Question | Status |
+| --- | --- |
+| [Q1 · Vector–matrix multiplication](01-vector-matrix/README.md) | Pending |
+| [Q2 · Matrix multiplication](02-matrix-matrix/README.md) | Pending |
+| [Q3 · Shortest paths](03-shortest-path/README.md) | Pending |
+| [Q4 · Mandelbrot set](04-mandelbrot/README.md) | Pending |
