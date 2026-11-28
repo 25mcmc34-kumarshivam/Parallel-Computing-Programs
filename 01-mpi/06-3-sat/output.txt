@@ -1,0 +1,4 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution sat 20
+witness bitmask=0
+sat,20,4,0.040683274,2

@@ -1,0 +1,15 @@
+$ gcc -std=c11 -O3 -Wall -Wextra -fopenmp solution.c -lm -o solution
+$ export OMP_WAIT_POLICY=PASSIVE
+$ ./solution generate-primes 30 4 primes.txt
+generate-primes,30,4,0.006165684,129
+$ cat primes.txt
+2
+3
+5
+7
+11
+13
+17
+19
+23
+29

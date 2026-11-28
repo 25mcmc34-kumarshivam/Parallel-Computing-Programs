@@ -1,0 +1,6 @@
+$ gcc -std=c11 -O3 -Wall -Wextra -fopenmp solution.c -lm -o solution
+$ export OMP_WAIT_POLICY=PASSIVE
+$ ./solution vecmat-for 512 4
+vecmat-for,512,4,0.003325751,6282348
+$ ./solution vecmat-sections 512 4
+vecmat-sections,512,4,0.003290788,6282348

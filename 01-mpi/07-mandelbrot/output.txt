@@ -1,0 +1,5 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution mandelbrot-static 350 mandelbrot-static.pgm
+mandelbrot-static,350,4,0.090919343,6415632
+$ mpirun --oversubscribe -np 4 ./solution mandelbrot-dynamic 350 mandelbrot-dynamic.pgm
+mandelbrot-dynamic,350,4,0.222279409,6415632

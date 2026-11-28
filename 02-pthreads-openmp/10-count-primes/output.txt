@@ -1,0 +1,4 @@
+$ gcc -std=c11 -O3 -Wall -Wextra -fopenmp solution.c -lm -o solution
+$ export OMP_WAIT_POLICY=PASSIVE
+$ ./solution count-primes 100000 4
+count-primes,100000,4,0.005316537,9592

@@ -1,0 +1,5 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution bucket-simple 5000
+bucket-simple,5000,4,0.001819565,8264216599
+$ mpirun --oversubscribe -np 4 ./solution bucket-alltoall 5000
+bucket-alltoall,5000,4,0.026594000,8264216599

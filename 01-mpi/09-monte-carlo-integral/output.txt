@@ -1,0 +1,5 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution integral-static 100000 sin 0 3.141592653589793
+integral-static,100000,4,0.001905127,1.9968142570398859
+$ mpirun --oversubscribe -np 4 ./solution integral-dynamic 100000 sin 0 3.141592653589793
+integral-dynamic,100000,4,0.001979205,1.9968142570398892

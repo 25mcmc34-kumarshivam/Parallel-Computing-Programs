@@ -1,0 +1,4 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution search 5000 7
+key=7 matches=10 first=176
+search,5000,4,0.004996936,10

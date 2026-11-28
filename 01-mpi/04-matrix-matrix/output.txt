@@ -1,0 +1,9 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution matmul 100 100 100
+matmul,100,4,0.024492090,23995578
+$ mpirun --oversubscribe -np 4 ./solution matmul 200 100 200
+matmul,200,4,0.013790776,95992786
+$ mpirun --oversubscribe -np 4 ./solution matmul 1000 2000 1000
+matmul,1000,4,0.860483355,48000010009
+$ mpirun --oversubscribe -np 4 ./solution matmul 5000 4000 5000
+matmul,5000,4,40.939412387,2400000080020

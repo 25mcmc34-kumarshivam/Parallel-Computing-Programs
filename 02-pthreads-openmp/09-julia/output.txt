@@ -1,0 +1,4 @@
+$ gcc -std=c11 -O3 -Wall -Wextra -fopenmp solution.c -lm -o solution
+$ export OMP_WAIT_POLICY=PASSIVE
+$ ./solution julia 300 4 julia.pgm
+julia,300,4,0.008448426,2185011

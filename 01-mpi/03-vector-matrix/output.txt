@@ -1,0 +1,7 @@
+$ mpicc -std=c11 -O3 -Wall -Wextra solution.c -lm -o solution
+$ mpirun --oversubscribe -np 4 ./solution vecmat-row 512
+vecmat-row,512,4,0.006080396,6282348
+$ mpirun --oversubscribe -np 4 ./solution vecmat-col 512
+vecmat-col,512,4,0.000661729,6282348
+$ mpirun --oversubscribe -np 4 ./solution vecmat-block 512
+vecmat-block,512,4,0.012225666,6282348
